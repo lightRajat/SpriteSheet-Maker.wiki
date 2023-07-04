@@ -1,6 +1,6 @@
 # Welcome to the RoadMap
 
-I If you wish to contribute, you can work on the following features... or suggest a new feature
+If you wish to contribute, you can work on the following features... or suggest a new feature
 
 ## Features in Mind
 
